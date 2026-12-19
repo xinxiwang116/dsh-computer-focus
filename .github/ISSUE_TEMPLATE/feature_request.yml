@@ -1,0 +1,36 @@
+name: Feature request / 功能建议
+description: Suggest an improvement that fits the plugin's focus. / 建议一个符合插件定位的改进。
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **隐私提醒：** 请不要在建议中粘贴真实的聊天标题、用户名、路径或凭据。举例请使用占位内容。
+        > **Privacy:** Do not paste real window titles, usernames, paths or credentials. Use placeholders in examples.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow / 遇到的问题或场景
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 你希望怎样处理
+      description: Describe the smallest change that would help. Mention any risk of closing apps or losing unsaved work.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 考虑过的替代方案
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety / 安全
+      options:
+        - label: I understand that this plugin can close windows and change system settings, and the idea should keep preview mode and restore behavior safe. / 我了解插件会关闭窗口并修改系统设置，希望改动仍保持预演模式和恢复行为安全。
+          required: true

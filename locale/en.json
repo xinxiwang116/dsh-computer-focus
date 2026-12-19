@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek computer focus",
+    "description": "While DeepSeek is working, close games, idle music and video apps, and other visible windows that are not in your keep list. If media is playing, a native Windows reminder appears instead and the playing app stays open. Windows system processes, the entire DeepSeek process tree, and chat/office apps in the default keep list are always protected. An optional full-power mode with an adjustable effort level (Off / Light / Standard / Strong / Extreme) raises DeepSeek's process priority, unlocks the AC power mode and keeps the system awake during focus, then restores everything afterwards. Open Settings → Computer focus to preview a scan, inspect the current desktop, edit the keep list, tune full-power mode, or enable force-quit. First install is preview-only: nothing is closed until you turn off preview mode and save. Normal close requests are used by default. Windows only; only apps with a visible main window on the current desktop are considered."
+  }
+}

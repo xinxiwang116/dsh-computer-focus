@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability / 私下报告安全问题
+    url: https://github.com/xinxiwang116/dsh-computer-focus/security/advisories/new
+    about: Please report vulnerabilities privately, not as public issues. 请私下报告，不要公开发布安全问题。
+  - name: Read the safety notes / 阅读安全与隐私说明
+    url: https://github.com/xinxiwang116/dsh-computer-focus#readme
+    about: Before enabling live mode or forceClose, review the safety and recovery boundaries. 开启正式专注或强制结束前请先阅读。

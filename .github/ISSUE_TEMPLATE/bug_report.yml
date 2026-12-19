@@ -1,0 +1,76 @@
+name: Bug report / 问题反馈
+description: Something did not work as documented. 请先阅读隐私提示。
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **隐私提醒：**「最近动作」和窗口列表里可能出现真实的聊天标题、文档名、用户名或文件路径。
+        > 发截图或粘贴日志前，请先遮住这些内容；不要提交凭据、token 或整段对话记录。
+        >
+        > **Privacy first:** Recent activity and window lists can contain real chat/document titles, usernames and paths.
+        > Mask them before posting screenshots or logs. Never paste credentials, tokens or full chat transcripts.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / 发生了什么
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      placeholder: |
+        1. Open Settings → Computer focus
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version / 插件版本
+      placeholder: e.g. 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DeepSeek Harness version / DSH 版本
+      placeholder: e.g. 0.3.0-rc.4
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version / Windows 版本
+      placeholder: e.g. Windows 11 23H2 (22631)
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode when it happened / 当时的模式
+      options:
+        - Preview mode (dry run) / 预演模式
+        - Live focus with forceClose off / 正式专注（未强制结束）
+        - Live focus with forceClose on / 正式专注（强制结束）
+        - Full-power mode was on / 当时开启了全力模式
+        - Not sure / 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized details / 已脱敏的补充信息
+      description: Relevant Recent activity lines, status-pill text or DSH error text. Mask window titles, paths and usernames.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check / 隐私确认
+      options:
+        - label: I masked window titles, usernames, paths and other personal data. / 我已遮住窗口标题、用户名、路径等隐私信息。
+          required: true

@@ -1,0 +1,8 @@
+- insert:
+    - id: deepseek-focus
+      name: 'dsh-computer-focus'
+      config:
+        enabled: true
+        dryRun: true
+        boost:
+          level: 0
